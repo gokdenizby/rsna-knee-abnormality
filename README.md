@@ -34,10 +34,10 @@ No pip installs needed — wheels (timm, decoders) install `--no-index` from att
 ## Credits
 Stack design: Mattia Angeli · DINOv2 members: Pilkwang Kim · CoAtNet/Raptor: Dread Development · RadImageNet heads: prvsiyan, Antoine G., Marwan Mahmoud · Reproduction base: skarin · ConvNeXt reader: goodpjw2008. Checkpoints are referenced, not redistributed.
 
-# ============ LICENSE (MIT — 2026) ============
+# ============ LICENSE (MIT — 2026 gokdenizby) ============
 MIT License
 
-Copyright (c) [YIL] [ADIN]
+Copyright (c) 2026 gokdenizby
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
